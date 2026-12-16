@@ -164,13 +164,4 @@ detected_tables = tables(r"path/to/course_content.pdf")
 
 ---
 
-## Roadmap
 
-- [x] Core `pdfplumber` text, word, line, and regex extraction
-- [x] 300 DPI visual table debugging pipeline
-- [x] Library comparison notes (`notes/info.md`)
-- [ ] Add `extract_tables()` with custom `table_settings` for borderless tables
-- [ ] Add `pymupdf/` module for high-speed extraction and `pymupdf4llm` Markdown conversion
-- [ ] Add CLI interface (`argparse` / `typer`) to pass PDF paths and page ranges from the terminal
-- [ ] Benchmark `pdfplumber` vs. `PyMuPDF` speed and accuracy on multi-page PDFs
-````[cite: 1, 2]
