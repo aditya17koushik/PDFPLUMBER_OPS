@@ -24,8 +24,7 @@ A structured Python toolkit and engineering reference for **PDF text extraction,
 ## Project Structure
 
 ```text
-PDFOPS/
-├── .venv/                                  # Isolated Python virtual environment (gitignored)
+PDFOPS/                              
 ├── assets/
 │   └── ATTENTION IS ALL YOU NEED_2.png     # 300 DPI rendered page with table-finder debug overlay
 ├── notes/
